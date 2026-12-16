@@ -1,0 +1,21 @@
+{
+  "n": 3751,
+  "correct": 3635,
+  "accuracy": 0.9690749133564383,
+  "macro_f1": 0.9633206017187864,
+  "top3": 0.9954678752332712,
+  "leaves": 752,
+  "fingerprint": "888d4da6a9aa8f14ba18d78ebaea02708ad41f2bd3d107a0659134b52fee59f4",
+  "thresholds": [
+    0.812757134437561,
+    0.04411307845331088
+  ],
+  "status": {
+    "ok": 3612,
+    "ambiguous": 87,
+    "unfamiliar": 52
+  },
+  "coverage": 0.9629432151426286,
+  "correct_accepted": 3539,
+  "accuracy_accepted": 0.9797895902547066
+}
