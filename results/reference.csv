@@ -1,0 +1,24 @@
+name,label,path,leaf
+00.jpg,Apple___Apple_scab,plantvillage dataset/color/Apple___Apple_scab/01a66316-0e98-4d3b-a56f-d78752cd043f___FREC_Scab 3003.JPG,Apple___Apple_scab:::19.0
+01.jpg,Apple___Black_rot,plantvillage dataset/color/Apple___Black_rot/00e909aa-e3ae-4558-9961-336bb0f35db3___JR_FrgE.S 8593.JPG,Apple_Frogeye Spot:::35.0
+02.jpg,Apple___Cedar_apple_rust,plantvillage dataset/color/Apple___Cedar_apple_rust/025b2b9a-0ec4-4132-96ac-7f2832d0db4a___FREC_C.Rust 3655.JPG,Apple___Cedar_apple_rust:::20.0
+03.jpg,Apple___healthy,plantvillage dataset/color/Apple___healthy/00907d8b-6ae6-4306-bfd7-d54471981a86___RS_HL 5709.JPG,Apple___healthy:::12.0
+04.jpg,Cherry_(including_sour)___Powdery_mildew,plantvillage dataset/color/Cherry_(including_sour)___Powdery_mildew/00d12ac0-a293-47e0-a4c6-a80f37204c39___FREC_Pwd.M 4812.JPG,Cherry_(including_sour)___Powdery_mildew:::36.0
+05.jpg,Cherry_(including_sour)___healthy,plantvillage dataset/color/Cherry_(including_sour)___healthy/002efba9-09b3-43de-93b7-5c2460185cde___JR_HL 9655.JPG,Cherry_(including_sour)___healthy:::71.0
+06.jpg,Peach___Bacterial_spot,plantvillage dataset/color/Peach___Bacterial_spot/00130039-8425-42e9-9dd9-15aead7271ff___Rut._Bact.S 3421.JPG,Peach___Bacterial_spot:::155.0
+07.jpg,Peach___healthy,plantvillage dataset/color/Peach___healthy/017d3d86-12bf-4280-8929-10dcd504ac46___Rutg._HL 3671.JPG,Peach___healthy:::46.0
+08.jpg,"Pepper,_bell___Bacterial_spot","plantvillage dataset/color/Pepper,_bell___Bacterial_spot/0022d6b7-d47c-4ee2-ae9a-392a53f48647___JR_B.Spot 8964.JPG","Pepper,_bell___Bacterial_spot:::JR_51.0"
+09.jpg,"Pepper,_bell___healthy","plantvillage dataset/color/Pepper,_bell___healthy/00100ffa-095e-4881-aebf-61fe5af7226e___JR_HL 7886.JPG","Pepper,_bell___healthy:::61.0"
+10.jpg,Potato___Early_blight,plantvillage dataset/color/Potato___Early_blight/002a55fb-7a3d-4a3a-aca8-ce2d5ebc6925___RS_Early.B 8170.JPG,Potato___Early_blight:::175.0
+11.jpg,Potato___Late_blight,plantvillage dataset/color/Potato___Late_blight/0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG,Potato___Late_blight:::176.0
+12.jpg,Potato___healthy,plantvillage dataset/color/Potato___healthy/00fc2ee5-729f-4757-8aeb-65c3355874f2___RS_HL 1864.JPG,Potato___healthy:::16.0
+13.jpg,Strawberry___Leaf_scorch,plantvillage dataset/color/Strawberry___Leaf_scorch/0112c6b2-72cd-402b-89cd-ca052983403e___RS_L.Scorch 1161.JPG,Strawberry___Leaf_scorch:::33.0
+14.jpg,Strawberry___healthy,plantvillage dataset/color/Strawberry___healthy/00166615-5e7b-4318-8957-5e50df335ee8___RS_HL 1785.JPG,Strawberry___healthy:::18.0
+15.jpg,Tomato___Bacterial_spot,plantvillage dataset/color/Tomato___Bacterial_spot/00416648-be6e-4bd4-bc8d-82f43f8a7240___GCREC_Bact.Sp 3110.JPG,Tomato___Bacterial_spot:::42.0
+16.jpg,Tomato___Early_blight,plantvillage dataset/color/Tomato___Early_blight/0012b9d2-2130-4a06-a834-b1f3af34f57e___RS_Erly.B 8389.JPG,Tomato___Early_blight:::179.0
+17.jpg,Tomato___Late_blight,plantvillage dataset/color/Tomato___Late_blight/0003faa8-4b27-4c65-bf42-6d9e352ca1a5___RS_Late.B 4946.JPG,Tomato___Late_blight:::21.0
+18.jpg,Tomato___Leaf_Mold,plantvillage dataset/color/Tomato___Leaf_Mold/00694db7-3327-45e0-b4da-a8bb7ab6a4b7___Crnl_L.Mold 6923.JPG,Tomato___Leaf_Mold:::82.0
+19.jpg,Tomato___Septoria_leaf_spot,plantvillage dataset/color/Tomato___Septoria_leaf_spot/0025c401-7785-49c5-8bef-780a8a0d3652___Matt.S_CG 2694.JPG,Tomato___Septoria_leaf_spot:::92.0
+20.jpg,Tomato___Spider_mites Two-spotted_spider_mite,plantvillage dataset/color/Tomato___Spider_mites Two-spotted_spider_mite/002835d1-c18e-4471-aa6e-8d8c29585e9b___Com.G_SpM_FL 8584.JPG,Tomato___Spider_mites Two-spotted_spider_mite:::205.0
+21.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/004273e3-e283-4ec6-b597-d0de1bfbc590___YLCV_GCREC 2434.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus:::135.0
+22.jpg,Tomato___healthy,plantvillage dataset/color/Tomato___healthy/0031da2a-8edd-468f-a8b1-106657717a32___RS_HL 0105.JPG,Tomato___healthy:::26.0

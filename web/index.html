@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Листок — анализ фотографий</title><link rel="stylesheet" href="/style.css"><script defer src="/client.js"></script></head>
+<body><header><div class="frame"><strong>Листок</strong><span>Фото остаётся на компьютере</span></div></header>
+<main class="frame">
+<section class="intro"><div><h1>Что с листом?</h1><p>Загрузите фото и выберите, как снят лист.</p></div>
+<button id="catalog">7 культур и 23 класса ↗</button></section>
+<div class="columns">
+<section class="photo">
+<div id="drop"><img id="preview" alt="Выбранный лист" hidden><div id="prompt">
+<span class="icon" aria-hidden="true">↑</span><h2>Перетащите фото сюда</h2>
+<p>JPEG или PNG до 8 МБ</p><button class="solid" id="choose">Выбрать файл</button></div></div>
+<input type="file" id="file" accept="image/png,image/jpeg" hidden>
+<div id="modes" role="group" aria-label="Условия съёмки" hidden>
+<button id="single" aria-pressed="true">Однотонный фон</button>
+<button id="garden" aria-pressed="false">Фото в саду</button>
+</div>
+<label id="species" hidden>Культура<select id="plant"><option value="">Определить автоматически</option></select></label>
+<div id="actions" hidden><button id="replace">Заменить фото</button><button class="solid" id="submit">Проверить лист</button></div>
+</section>
+<section class="panel" aria-live="polite">
+<div id="start"><h2>Попробуйте на примере</h2><p>Выберите снимок из тестовой выборки.</p>
+<div id="samples">
+<button data-id="apple"><img src="/examples/apple.jpg" alt="">Яблоня 1</button>
+<button data-id="rust"><img src="/examples/rust.jpg" alt="">Яблоня 2</button>
+<button data-id="potato"><img src="/examples/potato.jpg" alt="">Картофель</button>
+<button data-id="tomato"><img src="/examples/tomato.jpg" alt="">Томат</button></div></div>
+<div id="fieldHelp" hidden><div class="eyebrow">Фото в саду · эксперимент</div>
+<h2>Какие листья подходят?</h2>
+<p>Выберите снимок, где хорошо видны пятна. Модель сравнит его с примерами девяти заболеваний.</p>
+<dl><dt>Яблоня</dt><dd>Парша и ржавчина</dd>
+<dt>Картофель</dt><dd>Альтернариоз и фитофтороз</dd>
+<dt>Томат</dt><dd>Альтернариоз, фитофтороз, бактериальная пятнистость, листовая плесень и септориоз</dd></dl></div>
+<div id="summary" hidden><div class="eyebrow" id="heading">Основная версия</div><h2 id="diagnosis"></h2><p id="crop"></p>
+<h3 id="alternatives">Другие варианты</h3><div id="others"></div><button id="reset">Проверить другое фото</button></div>
+<div id="declined" hidden>
+<div class="eyebrow">Без диагноза</div><h2 id="reason"></h2>
+<p id="advice"></p><button id="restart">Выбрать другое фото</button>
+</div>
+<div id="warning" hidden role="alert"></div>
+<p id="gardenNotice" class="notice" hidden>Режим экспериментальный. Отдельного класса «здоровый лист» нет. Возможны ошибки даже при чётком снимке. Сверьте результат со специалистом.</p>
+<p id="normalNotice" class="notice">Лучше всего подходят снимки одного листа на ровном фоне. Модель может ошибиться или отказаться от ответа. Сверьте результат со специалистом.</p>
+</section></div>
+<section id="guide" hidden><div class="guide-head"><h2>Сравнить с примерами</h2>
+<select id="browse" aria-label="Культура в справочнике"></select></div>
+<p>Подписанные снимки из обучающей выборки. Они не зависят от результата анализа.</p>
+<div id="tiles"></div></section>
+<footer>Учебный проект на данных PlantVillage и PlantDoc</footer>
+</main><dialog><button id="close" aria-label="Закрыть">×</button><h2>Однотонный фон · 23 класса</h2><div id="list"></div></dialog>
+</body></html>

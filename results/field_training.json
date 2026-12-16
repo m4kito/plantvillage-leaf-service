@@ -1,0 +1,20 @@
+{
+  "train": 724,
+  "validation": 155,
+  "selected_epoch": 10,
+  "macro_f1": 0.41315717127037876,
+  "similarity_min": 0.7365649938583374,
+  "score_min": 0.6,
+  "classes": [
+    "Apple___Apple_scab",
+    "Apple___Cedar_apple_rust",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "other"
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "weight": 0,
+    "center": false,
+    "color": 0.0,
+    "macro_f1": 0.41315717127037876,
+    "accuracy": 0.45806451612903226
+  },
+  {
+    "weight": 0.5,
+    "center": false,
+    "color": 0.0,
+    "macro_f1": 0.5064983766233766,
+    "accuracy": 0.5483870967741935
+  },
+  {
+    "weight": 1.0,
+    "center": false,
+    "color": 0.0,
+    "macro_f1": 0.5697362060282637,
+    "accuracy": 0.6258064516129033
+  },
+  {
+    "weight": 0.5,
+    "center": false,
+    "color": 0.25,
+    "macro_f1": 0.5211728455337478,
+    "accuracy": 0.567741935483871
+  },
+  {
+    "weight": 1.0,
+    "center": false,
+    "color": 0.25,
+    "macro_f1": 0.5865135981021536,
+    "accuracy": 0.6451612903225806
+  },
+  {
+    "weight": 0.5,
+    "center": false,
+    "color": 0.5,
+    "macro_f1": 0.5235712768417031,
+    "accuracy": 0.5741935483870968
+  },
+  {
+    "weight": 1.0,
+    "center": false,
+    "color": 0.5,
+    "macro_f1": 0.5438050594474859,
+    "accuracy": 0.6
+  },
+  {
+    "weight": 0.5,
+    "center": true,
+    "color": 0.0,
+    "macro_f1": 0.5271887679897425,
+    "accuracy": 0.567741935483871
+  },
+  {
+    "weight": 1.0,
+    "center": true,
+    "color": 0.0,
+    "macro_f1": 0.5709689754689755,
+    "accuracy": 0.6129032258064516
+  },
+  {
+    "weight": 0.5,
+    "center": true,
+    "color": 0.25,
+    "macro_f1": 0.5121738928832524,
+    "accuracy": 0.5612903225806452
+  },
+  {
+    "weight": 1.0,
+    "center": true,
+    "color": 0.25,
+    "macro_f1": 0.6001395110525545,
+    "accuracy": 0.6451612903225806
+  },
+  {
+    "weight": 0.5,
+    "center": true,
+    "color": 0.5,
+    "macro_f1": 0.5257427144204049,
+    "accuracy": 0.5741935483870968
+  },
+  {
+    "weight": 1.0,
+    "center": true,
+    "color": 0.5,
+    "macro_f1": 0.5820750360750362,
+    "accuracy": 0.632258064516129
+  }
+]
