@@ -6,7 +6,7 @@
 
 **Итоговые материалы**
 
-[Отчёт в PDF](final/Report.pdf) · [Презентация с заметками](final/Presentation.pptx) · [Слайды в PDF](final/Presentation.pdf) · [Демонстрация](docs/) · [Описание проекта для Kaggle](final/Writeup.md)
+[Полный отчёт для Kaggle](final/Report.pdf) · [Отчёт по НИР с общим титульным листом](final/TeamReport.pdf) · [Презентация с заметками](final/Presentation.pptx) · [Слайды в PDF](final/Presentation.pdf) · [Демонстрация](docs/) · [Описание проекта для Kaggle](final/Writeup.md)
 
 [Соревнование на Kaggle](https://www.kaggle.com/competitions/kmbo-practic/overview) · [01. Задача](01.docx) · [02. Данные](02.ipynb) · [03. Базовая модель](03.ipynb) · [04. Эксперименты](04.ipynb)
 
